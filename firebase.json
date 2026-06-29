@@ -1,0 +1,26 @@
+{
+	"firestore": {
+		"rules": "firestore.rules"
+	},
+	"flutter": {
+		"platforms": {
+			"android": {
+				"default": {
+					"projectId": "cake-mamma-13154",
+					"appId": "1:17741994482:android:5678429f90d01aec6cb36b",
+					"fileOutput": "android/app/google-services.json"
+				}
+			},
+			"dart": {
+				"lib/firebase_options.dart": {
+					"projectId": "cake-mamma-13154",
+					"configurations": {
+						"android": "1:17741994482:android:5678429f90d01aec6cb36b",
+						"web": "1:17741994482:web:1d864936d1dbb5a86cb36b",
+						"windows": "1:17741994482:web:d23d61f21fca73426cb36b"
+					}
+				}
+			}
+		}
+	}
+}
